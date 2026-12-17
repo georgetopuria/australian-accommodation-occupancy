@@ -12,9 +12,7 @@ in New South Wales.
 
 ## Noteboock
 
-[`australian_accommodation_occupancy.ipynb`](australian_accommodation_occupancy.ipynb)
-contains the data preparation, validation checks, exploratory charts, forecasting
-models, and results.
+[AUS hotel.ipynb](AUS%20hotel.ipynb) contains the data preparation, validation checks, exploratory charts, forecasting models, and results.
 
 ## Data
 
